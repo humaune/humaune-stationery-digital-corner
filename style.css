@@ -1033,3 +1033,55 @@ img {
     animation: none !important;
   }
 }
+/* ===== কভার ছবি ছাড়া হিরো কার্ড ===== */
+.cover-frame {
+  max-width: 470px;
+  margin: 0 auto;
+  padding: 40px 28px 34px;
+  border-radius: 22px;
+  background: linear-gradient(155deg, rgba(255, 255, 255, .09), rgba(244, 189, 69, .13));
+  backdrop-filter: blur(6px);
+}
+
+.cover-caption {
+  flex-direction: column;
+  text-align: center;
+  gap: 18px;
+  padding: 0;
+  background: none;
+  border-top: 0;
+}
+
+.cover-caption img {
+  width: 150px;
+  height: 150px;
+  border-width: 3px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .35);
+}
+
+.cover-caption strong {
+  font-size: 1.4rem;
+  line-height: 1.35;
+}
+
+.cover-caption small {
+  font-size: .95rem;
+  margin-top: 4px;
+}
+
+.floating-badge {
+  margin-top: -22px;
+}
+
+@media (max-width: 700px) {
+  .cover-frame {
+    padding: 30px 20px 28px;
+  }
+  .cover-caption img {
+    width: 120px;
+    height: 120px;
+  }
+  .cover-caption strong {
+    font-size: 1.2rem;
+  }
+}
