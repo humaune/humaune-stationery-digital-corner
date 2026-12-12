@@ -6,6 +6,8 @@
   --teal: #147b78;
   --gold: #f4bd45;
   --gold-bright: #ffd700;
+  --whatsapp: #25d366;
+  --whatsapp-dark: #1db954;
   --cream: #fbf8f1;
   --paper: #fff;
   --ink: #1d2d3b;
@@ -252,9 +254,15 @@ img {
 
 .hero-actions {
   display: flex;
-  gap: 13px;
+  gap: 12px;
   flex-wrap: wrap;
   margin-top: 28px;
+}
+
+.btn-icon {
+  width: 18px;
+  height: 18px;
+  flex: none;
 }
 
 .button {
@@ -262,10 +270,10 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  padding: 13px 22px;
+  gap: 10px;
+  padding: 13px 20px;
   border-radius: 9px;
-  font: 600 1rem "Hind Siliguri", sans-serif;
+  font: 600 .98rem "Hind Siliguri", sans-serif;
   cursor: pointer;
   transition: transform .2s, box-shadow .2s, background .2s;
 }
@@ -285,6 +293,15 @@ img {
   color: var(--navy);
 }
 
+.button-whatsapp {
+  background: var(--whatsapp);
+  color: #ffffff;
+}
+
+.button-whatsapp:hover {
+  background: var(--whatsapp-dark);
+}
+
 .button-outline {
   border: 1px solid rgba(255, 255, 255, .48);
   color: white;
@@ -295,14 +312,23 @@ img {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-top: 30px;
+  margin-top: 28px;
   color: #d1dfe7;
   font-size: .92rem;
 }
 
 .note-icon {
-  font-size: 1.3rem;
+  width: 20px;
+  height: 20px;
   color: var(--gold);
+  flex: none;
+  display: grid;
+  place-items: center;
+}
+
+.note-icon svg {
+  width: 19px;
+  height: 19px;
 }
 
 .hero-showcase {
@@ -525,8 +551,11 @@ img {
   border-radius: 12px;
   background: #e8f2ef;
   color: var(--teal);
-  font-size: 1.8rem;
-  font-weight: 700;
+}
+
+.service-icon svg {
+  width: 24px;
+  height: 24px;
 }
 
 .card-number {
@@ -567,16 +596,29 @@ img {
   flex-direction: column;
   align-items: center;
   gap: 12px;
-  transition: background .2s, transform .2s;
+  transition: background .2s, transform .2s, border-color .2s;
 }
 
 .product-item:hover {
   background: #eff6f2;
+  border-color: #cce0da;
   transform: translateY(-4px);
 }
 
-.product-item span {
-  font-size: 2.5rem;
+.product-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e4eae7;
+  color: var(--navy);
+  display: grid;
+  place-items: center;
+}
+
+.product-icon svg {
+  width: 26px;
+  height: 26px;
 }
 
 .product-item b {
@@ -715,7 +757,7 @@ img {
   display: flex;
   align-items: center;
   gap: 17px;
-  padding: 20px 0;
+  padding: 18px 0;
   border-bottom: 1px solid #e2e5df;
 }
 
@@ -728,7 +770,11 @@ img {
   color: var(--teal);
   display: grid;
   place-items: center;
-  font-size: 1.4rem;
+}
+
+.contact-icon svg {
+  width: 22px;
+  height: 22px;
 }
 
 .contact-row > span:nth-child(2) {
@@ -818,8 +864,9 @@ img {
 }
 
 .form-note {
-  font-size: .8rem;
+  font-size: .82rem;
   color: var(--muted);
+  line-height: 1.6;
 }
 
 .hidden {
@@ -858,21 +905,26 @@ img {
   position: fixed;
   right: 22px;
   bottom: 22px;
-  width: 57px;
-  height: 57px;
+  width: 58px;
+  height: 58px;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: #20c76a;
+  background: var(--whatsapp);
   color: white;
-  font-size: 1.8rem;
-  box-shadow: 0 7px 22px rgba(5, 43, 28, .35);
+  box-shadow: 0 8px 24px rgba(5, 43, 28, .38);
   z-index: 40;
-  transition: transform .2s;
+  transition: transform .2s, background .2s;
+}
+
+.floating-whatsapp svg {
+  width: 28px;
+  height: 28px;
 }
 
 .floating-whatsapp:hover {
   transform: translateY(-4px) scale(1.04);
+  background: var(--whatsapp-dark);
 }
 
 /* Responsive */
@@ -937,6 +989,9 @@ img {
   }
   .hero h1 {
     font-size: clamp(2.5rem, 10.5vw, 3.8rem);
+  }
+  .hero-actions .button {
+    width: 100%;
   }
   .floating-badge {
     margin-right: 8px;
@@ -1011,9 +1066,6 @@ img {
   .service-grid {
     grid-template-columns: 1fr;
   }
-  .hero-actions .button {
-    width: 100%;
-  }
   .hero-bottom .container {
     font-size: .68rem;
   }
@@ -1031,57 +1083,5 @@ img {
   *::after {
     transition: none !important;
     animation: none !important;
-  }
-}
-/* ===== কভার ছবি ছাড়া হিরো কার্ড ===== */
-.cover-frame {
-  max-width: 470px;
-  margin: 0 auto;
-  padding: 40px 28px 34px;
-  border-radius: 22px;
-  background: linear-gradient(155deg, rgba(255, 255, 255, .09), rgba(244, 189, 69, .13));
-  backdrop-filter: blur(6px);
-}
-
-.cover-caption {
-  flex-direction: column;
-  text-align: center;
-  gap: 18px;
-  padding: 0;
-  background: none;
-  border-top: 0;
-}
-
-.cover-caption img {
-  width: 150px;
-  height: 150px;
-  border-width: 3px;
-  box-shadow: 0 14px 34px rgba(0, 0, 0, .35);
-}
-
-.cover-caption strong {
-  font-size: 1.4rem;
-  line-height: 1.35;
-}
-
-.cover-caption small {
-  font-size: .95rem;
-  margin-top: 4px;
-}
-
-.floating-badge {
-  margin-top: -22px;
-}
-
-@media (max-width: 700px) {
-  .cover-frame {
-    padding: 30px 20px 28px;
-  }
-  .cover-caption img {
-    width: 120px;
-    height: 120px;
-  }
-  .cover-caption strong {
-    font-size: 1.2rem;
   }
 }
