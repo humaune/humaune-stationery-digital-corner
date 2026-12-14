@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>স্টেশনারি | হুমায়ুন স্টেশনারি অ্যান্ড ডিজিটাল কর্নার</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { dark: '#0B1C2C', navy: '#0F2740', gold: '#E8B923', light: '#F8F5F0' }
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Noto Sans Bengali',system-ui,sans-serif}</style>
+</head>
+<body class="bg-brand-light text-gray-800">
+
+  <header class="sticky top-0 z-50 bg-brand-dark/95 backdrop-blur border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/logo.png" alt="লোগো" class="w-11 h-11 rounded-full object-cover border-2 border-brand-gold/40">
+        <div class="leading-tight">
+          <div class="text-white font-semibold text-sm sm:text-base">হুমায়ুন</div>
+          <div class="text-brand-gold text-xs">স্টেশনারি অ্যান্ড ডিজিটাল কর্নার</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-white/90">
+        <a href="index.html" class="hover:text-brand-gold">হোম</a>
+        <a href="services.html" class="hover:text-brand-gold">সেবাসমূহ</a>
+        <a href="products.html" class="text-brand-gold font-medium">স্টেশনারি</a>
+        <a href="gallery.html" class="hover:text-brand-gold">গ্যালারি</a>
+        <a href="about.html" class="hover:text-brand-gold">আমাদের সম্পর্কে</a>
+        <a href="contact.html" class="bg-brand-gold text-brand-dark px-4 py-2 rounded-full font-semibold">যোগাযোগ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden text-white p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-brand-navy border-t border-white/10">
+      <div class="px-4 py-4 flex flex-col gap-3 text-white">
+        <a href="index.html" class="py-2">হোম</a>
+        <a href="services.html" class="py-2">সেবাসমূহ</a>
+        <a href="products.html" class="py-2 text-brand-gold">স্টেশনারি</a>
+        <a href="gallery.html" class="py-2">গ্যালারি</a>
+        <a href="about.html" class="py-2">আমাদের সম্পর্কে</a>
+        <a href="contact.html" class="py-2 text-brand-gold font-semibold">যোগাযোগ</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="bg-brand-dark text-white py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <p class="text-brand-gold text-sm mb-2">দৈনন্দিন প্রয়োজন</p>
+      <h1 class="text-3xl md:text-4xl font-bold">স্টেশনারি পণ্য</h1>
+      <p class="text-white/70 mt-3">পড়াশোনা, অফিস ও উপহারের জন্য নানা ধরনের প্রয়োজনীয় সামগ্রী।</p>
+    </div>
+  </section>
+
+  <section class="py-14">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-5">
+
+        <div class="bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-md transition">
+          <div class="text-5xl mb-4">📓</div>
+          <h2 class="font-bold text-lg text-brand-dark mb-2">খাতা</h2>
+          <p class="text-sm text-gray-500 mb-4">বিভিন্ন সাইজের খাতা ও নোটবুক</p>
+          <a href="https://wa.me/8801553438554?text=খাতা%20সম্পর্কে%20জানতে%20চাই" target="_blank" class="text-sm bg-brand-dark text-white px-4 py-2 rounded-full inline-block">অর্ডার করুন</a>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-md transition">
+          <div class="text-5xl mb-4">🖊️</div>
+          <h2 class="font-bold text-lg text-brand-dark mb-2">কলম</h2>
+          <p class="text-sm text-gray-500 mb-4">বলপয়েন্ট, জেল, মার্কার ও আরও</p>
+          <a href="https://wa.me/8801553438554?text=কলম%20সম্পর্কে%20জানতে%20চাই" target="_blank" class="text-sm bg-brand-dark text-white px-4 py-2 rounded-full inline-block">অর্ডার করুন</a>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-md transition">
+          <div class="text-5xl mb-4">📁</div>
+          <h2 class="font-bold text-lg text-brand-dark mb-2">ফাইল</h2>
+          <p class="text-sm text-gray-500 mb-4">প্লাস্টিক ফাইল, ফোল্ডার, রিং বাইন্ডার</p>
+          <a href="https://wa.me/8801553438554?text=ফাইল%20সম্পর্কে%20জানতে%20চাই" target="_blank" class="text-sm bg-brand-dark text-white px-4 py-2 rounded-full inline-block">অর্ডার করুন</a>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-md transition">
+          <div class="text-5xl mb-4">🎁</div>
+          <h2 class="font-bold text-lg text-brand-dark mb-2">গিফট আইটেম</h2>
+          <p class="text-sm text-gray-500 mb-4">উপহারের জন্য সুন্দর সামগ্রী</p>
+          <a href="https://wa.me/8801553438554?text=গিফট%20আইটেম%20সম্পর্কে%20জানতে%20চাই" target="_blank" class="text-sm bg-brand-dark text-white px-4 py-2 rounded-full inline-block">অর্ডার করুন</a>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-md transition">
+          <div class="text-5xl mb-4">📚</div>
+          <h2 class="font-bold text-lg text-brand-dark mb-2">শিক্ষা সামগ্রী</h2>
+          <p class="text-sm text-gray-500 mb-4">স্কেল, ইরেজার, পেন্সিল, জ্যামিতি বক্স</p>
+          <a href="https://wa.me/8801553438554?text=শিক্ষা%20সামগ্রী%20সম্পর্কে%20জানতে%20চাই" target="_blank" class="text-sm bg-brand-dark text-white px-4 py-2 rounded-full inline-block">অর্ডার করুন</a>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-md transition">
+          <div class="text-5xl mb-4">📎</div>
+          <h2 class="font-bold text-lg text-brand-dark mb-2">অফিস সরঞ্জাম</h2>
+          <p class="text-sm text-gray-500 mb-4">স্ট্যাপলার, পেপার ক্লিপ, নোটপ্যাড</p>
+          <a href="https://wa.me/8801553438554?text=অফিস%20সরঞ্জাম%20সম্পর্কে%20জানতে%20চাই" target="_blank" class="text-sm bg-brand-dark text-white px-4 py-2 rounded-full inline-block">অর্ডার করুন</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 bg-brand-dark text-white text-center">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-2xl font-bold mb-3">আপনার পছন্দের পণ্য খুঁজে পাচ্ছেন না?</h2>
+      <p class="text-white/70 mb-6">সরাসরি WhatsApp বা ফোনে জানান, আমরা সাহায্য করব।</p>
+      <a href="https://wa.me/8801553438554" target="_blank" class="inline-block bg-brand-gold text-brand-dark px-6 py-3 rounded-full font-semibold">WhatsApp করুন</a>
+    </div>
+  </section>
+
+  <footer class="bg-brand-dark text-white/80 py-8 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 text-center text-sm">
+      © ২০২৬ হুমায়ুন স্টেশনারি অ্যান্ড ডিজিটাল কর্নার
+    </div>
+  </footer>
+
+  <a href="https://wa.me/8801553438554" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg z-50">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script>
+    document.getElementById('menuBtn')?.addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
