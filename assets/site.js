@@ -1,0 +1,20 @@
+(function(){
+var W='8801553438554',P=document.body.dataset.page;
+var wa=function(t){return 'https://wa.me/'+W+'?text='+encodeURIComponent(t||'আসসালামু আলাইকুম, আমি সেবা সম্পর্কে জানতে চাই।')};
+var WAI='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97s-.47-.15-.67.15-.77.97-.94 1.16c-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48a9 9 0 0 1-1.65-2.06c-.17-.3-.02-.46.13-.6l.45-.52c.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.7.63.72.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8a9.9 9.9 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37A9.86 9.86 0 0 1 2.2 12C2.2 6.55 6.6 2.1 12.05 2.1c2.64 0 5.12 1.03 6.99 2.9A9.8 9.8 0 0 1 21.93 12c0 5.45-4.44 9.8-9.88 9.8M20.46 3.5A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.4"/></svg>';
+var nav=[['index','হোম'],['services','সেবাসমূহ'],['products','স্টেশনারি'],['gallery','গ্যালারি'],['about','আমাদের সম্পর্কে']];
+var links=nav.map(function(n){return '<a href="'+n[0]+'.html"'+(P===n[0]?' class="on" aria-current="page"':'')+'>'+n[1]+'</a>'}).join('')+'<a class="cta'+(P==='contact'?' on':'')+'" href="contact.html">যোগাযোগ</a>';
+var h=document.createElement('header');h.className='top';
+h.innerHTML='<div class="wrap"><a class="brand" href="index.html"><img src="assets/logo.png" alt="হুমায়ুন স্টেশনারি লোগো" width="44" height="44"><span><b>হুমায়ুন</b><small>স্টেশনারি অ্যান্ড ডিজিটাল কর্নার</small></span></a><button class="burger" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="nav">☰</button><nav class="nav" id="nav" aria-label="প্রধান মেনু">'+links+'</nav></div>';
+document.body.prepend(h);
+var b=h.querySelector('.burger'),n=h.querySelector('.nav');
+b.onclick=function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'};
+var f=document.createElement('footer');
+f.innerHTML='<div class="wrap"><div class="grid"><div><a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="44" height="44" loading="lazy"><span><b>হুমায়ুন স্টেশনারি</b><small>অ্যান্ড ডিজিটাল কর্নার</small></span></a><p style="margin-top:12px">পটুয়াখালীর বিশ্বস্ত স্টেশনারি ও ডিজিটাল সেবা কেন্দ্র।</p></div><div><h4>দ্রুত লিংক</h4><ul>'+nav.slice(1).map(function(x){return '<li><a href="'+x[0]+'.html">'+x[1]+'</a></li>'}).join('')+'<li><a href="contact.html">যোগাযোগ</a></li></ul></div><div><h4>যোগাযোগ</h4><ul><li>📍 বনানী হোটেলের পূর্ব পাশে, কলেজ রোড, পটুয়াখালী</li><li>📞 <a href="tel:+8801553438554">01553438554</a></li><li>🕒 সকাল ৮:০০ – রাত ১০:০০ (শুক্রবার বন্ধ)</li></ul></div></div><p class="copy">© ২০২৬ হুমায়ুন স্টেশনারি অ্যান্ড ডিজিটাল কর্নার। সর্বস্বত্ব সংরক্ষিত।</p></div>';
+document.body.append(f);
+var x=document.createElement('div');
+x.innerHTML='<a class="fab" href="'+wa()+'" target="_blank" rel="noopener" aria-label="WhatsApp-এ যোগাযোগ করুন">'+WAI+'</a><div class="mbar"><a href="tel:+8801553438554">📞 কল করুন</a><a href="'+wa()+'" target="_blank" rel="noopener">WhatsApp</a></div>';
+document.body.append(x);
+document.querySelectorAll('a[data-wa]').forEach(function(a){a.href=wa(a.dataset.wa?a.dataset.wa+' সম্পর্কে জানতে চাই':'');a.target='_blank';a.rel='noopener'});
+window.waLink=wa;
+})();

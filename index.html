@@ -1,297 +1,39 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>হুমায়ুন স্টেশনারি অ্যান্ড ডিজিটাল কর্নার | পটুয়াখালী</title>
-  <meta name="description" content="পটুয়াখালীর বিশ্বস্ত স্টেশনারি ও ডিজিটাল সেবা কেন্দ্র। ফটোকপি, প্রিন্টিং, কম্পোজ, স্ক্যানিং, গ্রাফিক ডিজাইন ও অনলাইন সেবা এক ছাদের নিচে।" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              dark: '#0B1C2C',
-              navy: '#0F2740',
-              gold: '#E8B923',
-              light: '#F8F5F0',
-              muted: '#6B7C8F'
-            }
-          },
-          fontFamily: {
-            bn: ['Noto Sans Bengali', 'system-ui', 'sans-serif']
-          }
-        }
-      }
-    }
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'Noto Sans Bengali', system-ui, sans-serif; }
-    .hero-gradient { background: linear-gradient(135deg, #0B1C2C 0%, #0F2740 50%, #163A5F 100%); }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>হুমায়ুন স্টেশনারি অ্যান্ড ডিজিটাল কর্নার | পটুয়াখালী</title>
+<meta name="description" content="পটুয়াখালীর বিশ্বস্ত স্টেশনারি ও ডিজিটাল সেবা কেন্দ্র। ফটোকপি, প্রিন্টিং, কম্পোজ, স্ক্যানিং, গ্রাফিক ডিজাইন ও অনলাইন আবেদন এক ছাদের নিচে।">
+<meta name="theme-color" content="#0B1C2C">
+<meta property="og:type" content="website"><meta property="og:locale" content="bn_BD">
+<meta property="og:title" content="হুমায়ুন স্টেশনারি অ্যান্ড ডিজিটাল কর্নার | পটুয়াখালী"><meta property="og:description" content="পটুয়াখালীর বিশ্বস্ত স্টেশনারি ও ডিজিটাল সেবা কেন্দ্র। ফটোকপি, প্রিন্টিং, কম্পোজ, স্ক্যানিং, গ্রাফিক ডিজাইন ও অনলাইন আবেদন এক ছাদের নিচে।">
+<meta property="og:image" content="https://humaune.github.io/humaune-stationery-digital-corner/assets/logo.png">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"হুমায়ুন স্টেশনারি অ্যান্ড ডিজিটাল কর্নার","telephone":"+8801553438554","address":{"@type":"PostalAddress","streetAddress":"বনানী হোটেলের পূর্ব পাশে, কলেজ রোড","addressLocality":"পটুয়াখালী সদর","addressCountry":"BD"},"openingHours":"Sa-Th 08:00-22:00"}</script>
 </head>
-<body class="bg-brand-light text-gray-800">
-
-  <!-- Navbar -->
-  <header class="sticky top-0 z-50 bg-brand-dark/95 backdrop-blur border-b border-white/10">
-    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3">
-        <img src="assets/logo.png" alt="হুমায়ুন লোগো" class="w-11 h-11 rounded-full object-cover border-2 border-brand-gold/40">
-        <div class="leading-tight">
-          <div class="text-white font-semibold text-sm sm:text-base">হুমায়ুন</div>
-          <div class="text-brand-gold text-xs">স্টেশনারি অ্যান্ড ডিজিটাল কর্নার</div>
-        </div>
-      </a>
-
-      <nav class="hidden md:flex items-center gap-6 text-sm text-white/90">
-        <a href="index.html" class="text-brand-gold font-medium">হোম</a>
-        <a href="services.html" class="hover:text-brand-gold transition">সেবাসমূহ</a>
-        <a href="products.html" class="hover:text-brand-gold transition">স্টেশনারি</a>
-        <a href="gallery.html" class="hover:text-brand-gold transition">গ্যালারি</a>
-        <a href="about.html" class="hover:text-brand-gold transition">আমাদের সম্পর্কে</a>
-        <a href="contact.html" class="bg-brand-gold text-brand-dark px-4 py-2 rounded-full font-semibold hover:bg-yellow-400 transition">যোগাযোগ</a>
-      </nav>
-
-      <!-- Mobile menu button -->
-      <button id="menuBtn" class="md:hidden text-white p-2">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-      </button>
-    </div>
-
-    <!-- Mobile Menu -->
-    <div id="mobileMenu" class="hidden md:hidden bg-brand-navy border-t border-white/10">
-      <div class="px-4 py-4 flex flex-col gap-3 text-white">
-        <a href="index.html" class="py-2 text-brand-gold">হোম</a>
-        <a href="services.html" class="py-2">সেবাসমূহ</a>
-        <a href="products.html" class="py-2">স্টেশনারি</a>
-        <a href="gallery.html" class="py-2">গ্যালারি</a>
-        <a href="about.html" class="py-2">আমাদের সম্পর্কে</a>
-        <a href="contact.html" class="py-2 font-semibold text-brand-gold">যোগাযোগ</a>
-      </div>
-    </div>
-  </header>
-
-  <!-- Hero -->
-  <section class="hero-gradient text-white">
-    <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
-      <div>
-        <p class="text-brand-gold text-sm font-medium mb-3">আপনার পাশে, প্রতিদিন</p>
-        <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight mb-5">
-          প্রয়োজনীয় সবকিছু<br>
-          <span class="text-brand-gold">এক ঠিকানায়।</span>
-        </h1>
-        <p class="text-white/80 text-base md:text-lg mb-8 max-w-lg">
-          স্টেশনারি পণ্য থেকে শুরু করে ফটোকপি, প্রিন্টিং ও অনলাইন সেবা—আপনার দৈনন্দিন কাজের নির্ভরযোগ্য সহযোগী।
-        </p>
-        <div class="flex flex-wrap gap-3">
-          <a href="tel:+8801553438554" class="inline-flex items-center gap-2 bg-brand-gold text-brand-dark px-5 py-3 rounded-full font-semibold hover:bg-yellow-400 transition">
-            এখনই কল করুন
-          </a>
-          <a href="https://wa.me/8801553438554" target="_blank" class="inline-flex items-center gap-2 bg-green-500 text-white px-5 py-3 rounded-full font-semibold hover:bg-green-600 transition">
-            WhatsApp-এ পাঠান
-          </a>
-          <a href="services.html" class="inline-flex items-center gap-2 border border-white/40 text-white px-5 py-3 rounded-full font-medium hover:bg-white/10 transition">
-            সেবাসমূহ দেখুন
-          </a>
-        </div>
-        <p class="mt-6 text-sm text-white/60">
-          বনানী হোটেলের পূর্ব পাশে, কলেজ রোড, পটুয়াখালী • শনি–বৃহস্পতি সকাল ৮টা–রাত ১০টা
-        </p>
-      </div>
-
-      <div class="flex justify-center">
-        <div class="bg-white/5 border border-white/15 rounded-2xl p-6 backdrop-blur text-center max-w-xs w-full shadow-2xl">
-          <img src="assets/logo.png" alt="লোগো" class="w-28 h-28 mx-auto rounded-full object-cover border-4 border-brand-gold/50 mb-4">
-          <h2 class="text-lg font-semibold">হুমায়ুন স্টেশনারি</h2>
-          <p class="text-brand-gold text-sm mb-3">অ্যান্ড ডিজিটাল কর্নার</p>
-          <p class="text-xs text-white/70 mb-4">শিক্ষা • অফিস • প্রিন্টিং • অনলাইন সেবা • গিফট আইটেম</p>
-          <div class="flex justify-center gap-2 text-xs">
-            <span class="bg-white/10 px-3 py-1 rounded-full">সকাল ৮:০০ – রাত ১০:০০</span>
-            <span class="bg-red-500/20 text-red-200 px-3 py-1 rounded-full">শুক্রবার বন্ধ</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Quick Services -->
-  <section class="py-16 bg-white">
-    <div class="max-w-6xl mx-auto px-4">
-      <div class="text-center mb-10">
-        <p class="text-brand-gold font-medium text-sm mb-2">আমরা যা করি</p>
-        <h2 class="text-2xl md:text-3xl font-bold text-brand-dark">আপনার প্রয়োজন, আমাদের সেবা</h2>
-      </div>
-
-      <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
-        <a href="services.html" class="group bg-brand-light hover:bg-brand-dark hover:text-white transition rounded-2xl p-5 text-center border border-gray-100">
-          <div class="text-3xl mb-3">🖨️</div>
-          <h3 class="font-semibold mb-1">ফটোকপি</h3>
-          <p class="text-sm text-gray-500 group-hover:text-white/70">সাদা-কালো ও রঙিন</p>
-        </a>
-        <a href="services.html" class="group bg-brand-light hover:bg-brand-dark hover:text-white transition rounded-2xl p-5 text-center border border-gray-100">
-          <div class="text-3xl mb-3">📄</div>
-          <h3 class="font-semibold mb-1">প্রিন্টিং</h3>
-          <p class="text-sm text-gray-500 group-hover:text-white/70">A4, লিগ্যাল ও কালার</p>
-        </a>
-        <a href="services.html" class="group bg-brand-light hover:bg-brand-dark hover:text-white transition rounded-2xl p-5 text-center border border-gray-100">
-          <div class="text-3xl mb-3">⌨️</div>
-          <h3 class="font-semibold mb-1">কম্পিউটার কম্পোজ</h3>
-          <p class="text-sm text-gray-500 group-hover:text-white/70">বাংলা ও ইংরেজি</p>
-        </a>
-        <a href="services.html" class="group bg-brand-light hover:bg-brand-dark hover:text-white transition rounded-2xl p-5 text-center border border-gray-100">
-          <div class="text-3xl mb-3">📷</div>
-          <h3 class="font-semibold mb-1">স্ক্যানিং</h3>
-          <p class="text-sm text-gray-500 group-hover:text-white/70">ডকুমেন্ট ও PDF</p>
-        </a>
-        <a href="services.html" class="group bg-brand-light hover:bg-brand-dark hover:text-white transition rounded-2xl p-5 text-center border border-gray-100">
-          <div class="text-3xl mb-3">🎨</div>
-          <h3 class="font-semibold mb-1">গ্রাফিক ডিজাইন</h3>
-          <p class="text-sm text-gray-500 group-hover:text-white/70">ব্যানার, পোস্টার, কার্ড</p>
-        </a>
-        <a href="services.html" class="group bg-brand-light hover:bg-brand-dark hover:text-white transition rounded-2xl p-5 text-center border border-gray-100">
-          <div class="text-3xl mb-3">🌐</div>
-          <h3 class="font-semibold mb-1">অনলাইন সেবা</h3>
-          <p class="text-sm text-gray-500 group-hover:text-white/70">ফরম পূরণ ও আবেদন</p>
-        </a>
-      </div>
-
-      <div class="text-center mt-8">
-        <a href="services.html" class="inline-flex items-center gap-2 text-brand-dark font-semibold hover:text-brand-gold transition">
-          সব সেবা দেখুন →
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Popular Products Preview -->
-  <section class="py-16 bg-brand-light">
-    <div class="max-w-6xl mx-auto px-4">
-      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between mb-8 gap-3">
-        <div>
-          <p class="text-brand-gold font-medium text-sm mb-1">দৈনন্দিন প্রয়োজন</p>
-          <h2 class="text-2xl md:text-3xl font-bold text-brand-dark">পছন্দের স্টেশনারি</h2>
-        </div>
-        <a href="products.html" class="text-sm font-semibold text-brand-dark hover:text-brand-gold">সব পণ্য দেখুন →</a>
-      </div>
-
-      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-        <div class="bg-white rounded-xl p-4 text-center shadow-sm border border-gray-100">
-          <div class="text-4xl mb-2">📓</div>
-          <h3 class="font-medium text-sm">খাতা</h3>
-        </div>
-        <div class="bg-white rounded-xl p-4 text-center shadow-sm border border-gray-100">
-          <div class="text-4xl mb-2">🖊️</div>
-          <h3 class="font-medium text-sm">কলম</h3>
-        </div>
-        <div class="bg-white rounded-xl p-4 text-center shadow-sm border border-gray-100">
-          <div class="text-4xl mb-2">📁</div>
-          <h3 class="font-medium text-sm">ফাইল</h3>
-        </div>
-        <div class="bg-white rounded-xl p-4 text-center shadow-sm border border-gray-100">
-          <div class="text-4xl mb-2">🎁</div>
-          <h3 class="font-medium text-sm">গিফট আইটেম</h3>
-        </div>
-        <div class="bg-white rounded-xl p-4 text-center shadow-sm border border-gray-100">
-          <div class="text-4xl mb-2">📚</div>
-          <h3 class="font-medium text-sm">শিক্ষা সামগ্রী</h3>
-        </div>
-        <div class="bg-white rounded-xl p-4 text-center shadow-sm border border-gray-100">
-          <div class="text-4xl mb-2">📎</div>
-          <h3 class="font-medium text-sm">অফিস সরঞ্জাম</h3>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Why Choose Us -->
-  <section class="py-16 bg-white">
-    <div class="max-w-6xl mx-auto px-4">
-      <div class="text-center mb-10">
-        <h2 class="text-2xl md:text-3xl font-bold text-brand-dark">কেন আমাদের বেছে নেবেন?</h2>
-      </div>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="text-center p-6 rounded-2xl bg-brand-light">
-          <div class="text-3xl mb-3">✅</div>
-          <h3 class="font-semibold text-lg mb-2">বিশ্বস্ত সেবা</h3>
-          <p class="text-gray-600 text-sm">নির্ভরযোগ্য মান ও সময়মতো কাজ সম্পন্ন।</p>
-        </div>
-        <div class="text-center p-6 rounded-2xl bg-brand-light">
-          <div class="text-3xl mb-3">⚡</div>
-          <h3 class="font-semibold text-lg mb-2">দ্রুত সেবা</h3>
-          <p class="text-gray-600 text-sm">জরুরি কাজও দ্রুত সম্পন্ন করার ব্যবস্থা।</p>
-        </div>
-        <div class="text-center p-6 rounded-2xl bg-brand-light">
-          <div class="text-3xl mb-3">🏠</div>
-          <h3 class="font-semibold text-lg mb-2">এক ছাদের নিচে</h3>
-          <p class="text-gray-600 text-sm">স্টেশনারি থেকে ডিজিটাল সেবা—সব এক জায়গায়।</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="py-14 hero-gradient text-white">
-    <div class="max-w-4xl mx-auto px-4 text-center">
-      <h2 class="text-2xl md:text-3xl font-bold mb-4">আপনার কাজের সহজ সমাধান চাই?</h2>
-      <p class="text-white/80 mb-8">আজই আমাদের সাথে যোগাযোগ করুন। আমরা আছি আপনার পাশে।</p>
-      <div class="flex flex-wrap justify-center gap-4">
-        <a href="tel:+8801553438554" class="bg-brand-gold text-brand-dark px-6 py-3 rounded-full font-semibold hover:bg-yellow-400 transition">কল করুন: 01553438554</a>
-        <a href="https://wa.me/8801553438554" target="_blank" class="bg-green-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-green-600 transition">WhatsApp করুন</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-brand-dark text-white/80 py-12">
-    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8">
-      <div>
-        <div class="flex items-center gap-3 mb-4">
-          <img src="assets/logo.png" alt="লোগো" class="w-10 h-10 rounded-full object-cover">
-          <div>
-            <div class="text-white font-semibold">হুমায়ুন স্টেশনারি</div>
-            <div class="text-brand-gold text-xs">অ্যান্ড ডিজিটাল কর্নার</div>
-          </div>
-        </div>
-        <p class="text-sm">পটুয়াখালীর বিশ্বস্ত স্টেশনারি ও ডিজিটাল সেবা কেন্দ্র।</p>
-      </div>
-      <div>
-        <h4 class="text-white font-semibold mb-3">দ্রুত লিংক</h4>
-        <ul class="space-y-2 text-sm">
-          <li><a href="services.html" class="hover:text-brand-gold">সেবাসমূহ</a></li>
-          <li><a href="products.html" class="hover:text-brand-gold">স্টেশনারি</a></li>
-          <li><a href="gallery.html" class="hover:text-brand-gold">গ্যালারি</a></li>
-          <li><a href="about.html" class="hover:text-brand-gold">আমাদের সম্পর্কে</a></li>
-          <li><a href="contact.html" class="hover:text-brand-gold">যোগাযোগ</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4 class="text-white font-semibold mb-3">যোগাযোগ</h4>
-        <ul class="space-y-2 text-sm">
-          <li>📍 বনানী হোটেলের পূর্ব পাশে, কলেজ রোড, পটুয়াখালী</li>
-          <li>📞 <a href="tel:+8801553438554" class="hover:text-brand-gold">01553438554</a></li>
-          <li>🕒 সকাল ৮:০০ – রাত ১০:০০ (শুক্রবার বন্ধ)</li>
-        </ul>
-      </div>
-    </div>
-    <div class="max-w-6xl mx-auto px-4 mt-10 pt-6 border-t border-white/10 text-center text-xs text-white/50">
-      © ২০২৬ হুমায়ুন স্টেশনারি অ্যান্ড ডিজিটাল কর্নার। সর্বস্বত্ব সংরক্ষিত।
-    </div>
-  </footer>
-
-  <!-- Floating WhatsApp -->
-  <a href="https://wa.me/8801553438554?text=আসসালামু%20আলাইকুম,%20আমি%20সেবা%20সম্পর্কে%20জানতে%20চাই।" 
-     target="_blank"
-     class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg z-50 transition">
-    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-  </a>
-
-  <script>
-    const btn = document.getElementById('menuBtn');
-    const menu = document.getElementById('mobileMenu');
-    btn?.addEventListener('click', () => menu.classList.toggle('hidden'));
-  </script>
+<body data-page="index">
+<main>
+<section class="hero"><div class="wrap">
+<div><p class="eyebrow">আপনার পাশে, প্রতিদিন</p>
+<h1>প্রয়োজনীয় সবকিছু<br><em>এক ঠিকানায়।</em></h1>
+<p class="lead">স্টেশনারি পণ্য থেকে শুরু করে ফটোকপি, প্রিন্টিং ও অনলাইন সেবা—আপনার দৈনন্দিন কাজের নির্ভরযোগ্য সহযোগী।</p>
+<div class="row"><a class="btn b-gold" href="tel:+8801553438554">📞 এখনই কল করুন</a><a class="btn b-green" data-wa="">WhatsApp-এ পাঠান</a><a class="btn b-line" href="services.html">সেবাসমূহ দেখুন</a></div>
+<p class="hint">📍 বনানী হোটেলের পূর্ব পাশে, কলেজ রোড, পটুয়াখালী</p></div>
+<div class="card-hero"><img src="assets/logo.png" alt="হুমায়ুন স্টেশনারি অ্যান্ড ডিজিটাল কর্নার লোগো" width="120" height="120"><h2>হুমায়ুন স্টেশনারি</h2><p class="g">অ্যান্ড ডিজিটাল কর্নার</p><p>শিক্ষা • অফিস • প্রিন্টিং • অনলাইন সেবা • গিফট আইটেম</p><span class="chip">সকাল ৮:০০ – রাত ১০:০০</span><span class="chip r">শুক্রবার বন্ধ</span></div>
+</div></section>
+<section class="sec w"><div class="wrap"><div class="head"><p class="eyebrow d">আমরা যা করি</p><h2>আপনার প্রয়োজন, আমাদের সেবা</h2></div><div class="grid g3"><a class="card ctr" href="services.html#photocopy"><div class="ic">🖨️</div><h3>ফটোকপি</h3><p>সাদা-কালো ও রঙিন</p></a><a class="card ctr" href="services.html#printing"><div class="ic">📄</div><h3>প্রিন্টিং</h3><p>A4, লিগ্যাল ও কালার</p></a><a class="card ctr" href="services.html#compose"><div class="ic">⌨️</div><h3>কম্পিউটার কম্পোজ</h3><p>বাংলা ও ইংরেজি</p></a><a class="card ctr" href="services.html#scan"><div class="ic">📷</div><h3>স্ক্যানিং</h3><p>ডকুমেন্ট ও PDF</p></a><a class="card ctr" href="services.html#design"><div class="ic">🎨</div><h3>গ্রাফিক ডিজাইন</h3><p>ব্যানার, পোস্টার, কার্ড</p></a><a class="card ctr" href="services.html#online"><div class="ic">🌐</div><h3>অনলাইন সেবা</h3><p>ফরম পূরণ ও আবেদন</p></a></div><p class="more"><a href="services.html">সব সেবা দেখুন →</a></p></div></section>
+<section class="sec"><div class="wrap"><div class="card wide" style="padding:32px"><div class="ic">🌐</div><h3 style="font-size:22px">সকল ধরনের অনলাইন আবেদন</h3><ul class="tl"><li>স্কুল, কলেজ ও বিশ্ববিদ্যালয় ভর্তি সংক্রান্ত সকল অনলাইন আবেদন</li><li>সরকারি ও বেসরকারি চাকরির সকল অনলাইন আবেদন</li><li>জন্ম নিবন্ধন</li><li>ই-পাসপোর্ট</li><li>ড্রাইভিং লাইসেন্স সহ সকল ধরনের আবেদন</li></ul><a class="btn b-green sm" data-wa="অনলাইন আবেদন">WhatsApp-এ জানুন</a></div></div></section>
+<section class="sec w"><div class="wrap"><div class="head"><p class="eyebrow d">দৈনন্দিন প্রয়োজন</p><h2>পছন্দের স্টেশনারি</h2></div><div class="grid g6"><div class="card h ctr"><div class="ic">📓</div><h3>খাতা</h3></div><div class="card h ctr"><div class="ic">🖊️</div><h3>কলম</h3></div><div class="card h ctr"><div class="ic">📁</div><h3>ফাইল</h3></div><div class="card h ctr"><div class="ic">🎁</div><h3>গিফট আইটেম</h3></div><div class="card h ctr"><div class="ic">📚</div><h3>শিক্ষা সামগ্রী</h3></div><div class="card h ctr"><div class="ic">📎</div><h3>অফিস সরঞ্জাম</h3></div></div><p class="more"><a href="products.html">সব পণ্য দেখুন →</a></p></div></section>
+<section class="sec"><div class="wrap"><div class="head"><h2>কেন আমাদের বেছে নেবেন?</h2></div><div class="grid g3" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+<div class="card ctr"><div class="ic">✅</div><h3>বিশ্বস্ত সেবা</h3><p>নির্ভরযোগ্য মান ও সময়মতো কাজ সম্পন্ন।</p></div>
+<div class="card ctr"><div class="ic">⚡</div><h3>দ্রুত সেবা</h3><p>জরুরি কাজও দ্রুত সম্পন্ন করার ব্যবস্থা।</p></div>
+<div class="card ctr"><div class="ic">🏠</div><h3>এক ছাদের নিচে</h3><p>স্টেশনারি থেকে ডিজিটাল সেবা—সব এক জায়গায়।</p></div></div></div></section>
+<section class="sec dk"><div class="wrap ctr"><div class="head"><h2>আপনার কাজের সহজ সমাধান চাই?</h2><p style="color:rgba(255,255,255,.8)">আজই যোগাযোগ করুন। আমরা আছি আপনার পাশে।</p></div><a class="btn b-gold" data-wa="">WhatsApp করুন</a></div></section>
+</main>
+<script src="assets/site.js"></script>
 </body>
 </html>
